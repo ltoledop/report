@@ -1,0 +1,141 @@
+{
+	"info": {
+		"_postman_id": "a4e4f043-6634-41b1-811b-e67dd5d45b18",
+		"name": "Alacoutdoor - Report",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "days",
+			"item": [
+				{
+					"name": "create",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"day\": \"08/09/2021\",\r\n    \"hourStart\": \"08:00\",\r\n    \"hourEnd\": \"18:00\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{server-local}}/days/create",
+							"host": [
+								"{{server-local}}"
+							],
+							"path": [
+								"days",
+								"create"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "playlist",
+			"item": [
+				{
+					"name": "create",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"playlistId\": 2,\r\n    \"namePlaylist\": \"D0107 - EL GOLF\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{server-local}}/playlist/create",
+							"host": [
+								"{{server-local}}"
+							],
+							"path": [
+								"playlist",
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getAll",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{server-local}}/playlist/getAll",
+							"host": [
+								"{{server-local}}"
+							],
+							"path": [
+								"playlist",
+								"getAll"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "contents",
+			"item": [
+				{
+					"name": "create",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"playlistId\" : 1,\r\n    \"slotId\" : 1,\r\n    \"nameSlot\" : \"Claro-1\",\r\n    \"contentId\" : 1,\r\n    \"nameContent\" : \"CLARO_ROCK_AND_ROLL_LIMA_30_09_19\",\r\n    \"clientId\" : 3,\r\n    \"nameClient\" : \"Claro\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{server-local}}/content/create",
+							"host": [
+								"{{server-local}}"
+							],
+							"path": [
+								"content",
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getAll",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{server-local}}/content/getAll",
+							"host": [
+								"{{server-local}}"
+							],
+							"path": [
+								"content",
+								"getAll"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
